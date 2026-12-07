@@ -48,6 +48,7 @@
 - [Markdown Editor](https://www.tools-online.app/tools/markdown) - Online Markdown editor with live preview, GitHub-flavored syntax, and image support.
 - [AI-Powered Online Notepad](https://www.tools-online.app/tools/notepad) - Online AI-powered notepad with grammar checking, writing assistance, rich text formatting, LaTeX support, and media embedding.
 - [MJML Email Editor](https://www.tools-online.app/tools/mjml) - Online MJML editor with real-time compilation, responsive email design, and AI-powered template generation.
+- [Text Tool Shed Sentence Counter](https://texttoolshed.com/sentence-counter/) - Count sentences and find the longest sentences for a copy-editing pass.
 
 ## Diagram & Visualization Tools
 
