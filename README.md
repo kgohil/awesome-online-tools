@@ -61,6 +61,7 @@
 - [JSON Compare Tool](https://www.tools-online.app/tools/json-compare) - Compare JSON files with semantic analysis, tree view of changes, and property-level merge editor.
 - [Code Compare Tool](https://www.tools-online.app/tools/code-compare) - Compare source code with semantic analysis, VS Code-style line merge, and intelligent merging for JavaScript, TypeScript, Python, Java, and C#.
 - [YAML Compare Tool](https://www.tools-online.app/tools/yaml-compare) - Compare YAML files with structure preservation, comment handling, and anchor/alias support for DevOps configurations.
+- [Toolardo Repository Architecture Analyzer](https://toolardo.com/developer/repository-architecture-analyzer) - Maps project architecture and component relationships locally in the browser.
 
 ## File Management Tools
 
