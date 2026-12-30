@@ -65,6 +65,7 @@
 ## File Management Tools
 
 - [File Merger Tool](https://www.tools-online.app/tools/merge-files) - Merge PDF files, Word documents, Excel spreadsheets, CSV, JSON, XML, and text files with smart memory management and drag-and-drop interface.
+- [LobbyClip photo layout](https://www.lobbyclip.com/#studio) - Create a branded two-photo PNG layout locally in the browser for free.
 
 ## DevOps & System Tools
 
